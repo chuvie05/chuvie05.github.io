@@ -24,7 +24,6 @@ const cardImages = [
 
 openBtn.addEventListener("click", () => {
   // Randomly shuffle the cardImages array and pick the first 2 cards
-  // This simulates drawing a random pack of 2 cards from the 6
   const shuffled = [...cardImages].sort(() => 0.5 - Math.random()).slice(0, 2);
   backImages[0].src = shuffled[0];
   backImages[1].src = shuffled[1];
@@ -43,7 +42,7 @@ openBtn.addEventListener("click", () => {
   openBtn.classList.remove("pulse");
   openBtn.style.opacity = 0.5;
 
-// After 1 second (enough for flip animations), show the reset button
+// After 1 second show the reset button
   setTimeout(() => {
     resetBtn.classList.remove("hidden");
   }, 1000);
