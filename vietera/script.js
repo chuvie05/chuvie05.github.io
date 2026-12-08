@@ -9,7 +9,16 @@ const cardImages = [
   "images/aodaicard.png",
   "images/lotuscard.png",
   "images/nonlacard.png",
+  "images/bivecard.png",
+  "images/suadaunanhcard.png",
+  "images/banhtrangtroncard.png",
+  "images/ghecoccard.png",
+  "images/deptoongcard.png",
+  "images/daugiocard.png",
+  "images/xienbancard.png",
+  "images/lixicard.png",
   "images/caphephincard.png",
+  "images/nemchuacard.png",
   "images/banhmicard.png"
 ];
 
