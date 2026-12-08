@@ -121,3 +121,71 @@ nav a:hover {
   font-weight:400;
 }
 
+/* Gallery popup and card presentation */
+.flip-card {
+  position: relative;
+  width: 233px;
+  height: 382px;
+  perspective: 1000px;
+  cursor: pointer;
+  transition: transform .2s ease, filter .2s ease;
+}
+.flip-card:hover { transform: translateY(-5px); filter: drop-shadow(0 10px 12px #120e0d55); }
+.flip-card > img { display: block; width: 100%; max-width: 100%; height: 100%; object-fit: contain; }
+.card-meaning { display: none; }
+.card-popup {
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgb(18 14 13 / 68%);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .25s ease, visibility .25s ease;
+}
+.card-popup.is-open { opacity: 1; visibility: visible; }
+.card-popup.is-closing { opacity: 0; visibility: hidden; transition: none; }
+.card-popup.is-closing .popup-card { visibility: visible; }
+.popup-content {
+  width: min(900px, 94vw);
+  display: grid;
+  grid-template-columns: minmax(180px, 40%) 1fr;
+  align-items: center;
+  gap: clamp(22px, 5vw, 64px);
+}
+.popup-card-slot { width: 100%; aspect-ratio: 233 / 382; }
+.popup-card { position: fixed; z-index: 21; left: 0; top: 0; width: 233px; height: 382px; perspective: 1100px; pointer-events: none; visibility: hidden; }
+.popup-visible .popup-card { visibility: visible; }
+.popup-card-inner {
+  position: relative; width: 100%; height: 100%; transform-style: preserve-3d;
+}
+.popup-face { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; backface-visibility: hidden; }
+.popup-back { transform: rotateY(180deg); }
+.flip-card.is-selected { visibility: hidden; }
+.popup-meaning {
+  display: flex;
+  align-items: center;
+  min-height: 180px;
+  box-sizing: border-box;
+  color: #f4e7d0;
+  background-color: #675130 !important;
+  border-radius: 14px;
+  padding: clamp(24px, 4vw, 44px);
+  font: 1.1rem/1.7 "Montserrat", sans-serif;
+  box-shadow: 0 15px 40px #0005;
+}
+.popup-close {
+  position: absolute; top: 20px; right: 26px; border: 0; border-radius: 50%;
+  width: 48px; height: 48px; color: #211a17; background: #f4e7d0; font-size: 2rem;
+  line-height: 1; cursor: pointer;
+}
+.popup-close:hover, .popup-close:focus-visible { background: white; outline: 3px solid #d1bfa6; }
+body.popup-visible { overflow: hidden; }
+@media (max-width: 600px) {
+  .popup-content { width: min(430px, 94vw); grid-template-columns: 1fr; gap: 14px; justify-items: center; }
+  .popup-card-slot { width: min(42vw, 165px); }
+  .popup-meaning { font-size: .95rem; line-height: 1.5; padding: 18px; }
+  .popup-close { top: 12px; right: 12px; }
+}

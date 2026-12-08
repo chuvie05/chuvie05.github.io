@@ -45,49 +45,26 @@
   <h2 class="instruction">Click on each card to know more about these iconic Vietnamese symbols</h2>
   <!-- all the cards dísplay -->
   <div class="gallery-container">
-  <!-- fliping from front to information of the cards (texts side) -->
-    <div class="flip-card">
-      <div class="flip-inner">
-        <div class="flip-front"><img src="images/tohesmall.png" alt="Tò he"></div>
-        <div class="flip-back"><p class="card-text">"Tò he - a traditional handmade toy crafted from clay that brings back memories of every Vietnamese childhood."</p></div>
-      </div>
+    <div class="flip-card" data-large="images/aodaicard.png"><img src="images/aodaismall.png" alt="Ao dai"><p class="card-meaning">Ao dai - The timeless beauty of Vietnamese national costume.</p></div>
+    <div class="flip-card" data-large="images/banhmicard.png"><img src="images/banhmismall.png" alt="Banh mi"><p class="card-meaning">Banh mi - a humble baguette that carries the warmth of Vietnamese streets, blending old memories and bold flavors in every bite.</p></div>
+    <div class="flip-card" data-large="images/banhtrangtroncard.png"><img src="images/banhtrangtronsmall.png" alt="Banh trang tron"><p class="card-meaning">xxx...</p></div>
+    <div class="flip-card" data-large="images/bivecard.png"><img src="images/bivesmall.png" alt="Bi ve"><p class="card-meaning">xxx...</p></div>
+    <div class="flip-card" data-large="images/caphephincard.png"><img src="images/caphephinsmall.png" alt="Ca phe phin"><p class="card-meaning">Ca phe - a rich brew slowly dripping through a metal filter, sweetened with condensed milk, capturing the unhurried charm and bold flavor of Vietnam in every drop.</p></div>
+    <div class="flip-card" data-large="images/daugiocard.png"><img src="images/daugiosmall.png" alt="Dau gio"><p class="card-meaning">xxx...</p></div>
+    <div class="flip-card" data-large="images/deptoongcard.png"><img src="images/deptoongsmall.png" alt="Dep to ong"><p class="card-meaning">xxx...</p></div>
+    <div class="flip-card" data-large="images/ghecoccard.png"><img src="images/ghecocsmall.png" alt="Ghe coc"><p class="card-meaning">xxx...</p></div>
+    <div class="flip-card" data-large="images/lotuscard.png"><img src="images/lotussmall.png" alt="Hoa Sen"><p class="card-meaning">Hoa Sen (lotus) - The purity and elegance of the national flower.</p></div>
+    <div class="flip-card" data-large="images/lixicard.png"><img src="images/lixismall.png" alt="Li xi"><p class="card-meaning">xxx...</p></div>
+    <div class="flip-card" data-large="images/nemchuacard.png"><img src="images/nemchuasmall.png" alt="Nem chua"><p class="card-meaning">xxx...</p></div>
+    <div class="flip-card" data-large="images/nonlacard.png"><img src="images/nonlasmall.png" alt="Non la"><p class="card-meaning">Non la (conical hat) - a simple palm-leaf hat that has gently followed generations of Vietnamese through sun, rain, and the rhythm of daily life.</p></div>
+    <div class="flip-card" data-large="images/suadaunanhcard.png"><img src="images/suadaunanhsmall.png" alt="Sua dau nanh"><p class="card-meaning">xxx...</p></div>
+    <div class="flip-card" data-large="images/tohecard.png"><img src="images/tohesmall.png" alt="To he"><p class="card-meaning">To he - a traditional handmade toy crafted from clay that brings back memories of every Vietnamese childhood.</p></div>
+    <div class="flip-card" data-large="images/xienbancard.png"><img src="images/xienbansmall.png" alt="Xien ban"><p class="card-meaning">xxx...</p></div>
     </div>
-
-    <div class="flip-card">
-      <div class="flip-inner">
-        <div class="flip-front"><img src="images/aodaismall.png" alt="Áo dài"></div>
-        <div class="flip-back"><p class="card-text">Áo dài - "The timeless beauty of Vietnamese national costume."</p></div>
-      </div>
-    </div>
-
-    <div class="flip-card">
-      <div class="flip-inner">
-        <div class="flip-front"><img src="images/lotussmall.png" alt="Hoa Sen"></div>
-        <div class="flip-back"><p class="card-text">Hoa Sen (lotus) - "The purity and elegance of the national flower."</p></div>
-      </div>
-    </div>
-
-    <div class="flip-card">
-      <div class="flip-inner">
-        <div class="flip-front"><img src="images/nonlasmall.png" alt="Nón lá"></div>
-        <div class="flip-back"><p class="card-text">Nón lá (conical hat) - a simple palm-leaf hat that has gently followed generations of Vietnamese through sun, rain, and the rhythm of daily life.</p></div>
-      </div>
-    </div>
-
-    <div class="flip-card">
-      <div class="flip-inner">
-        <div class="flip-front"><img src="images/caphephinsmall.png" alt="Cà phê phin"></div>
-        <div class="flip-back"><p class="card-text">"Cà phê – a rich brew slowly dripping through a metal filter, sweetened with condensed milk, capturing the unhurried charm and bold flavor of Vietnam in every drop."</p></div>
-      </div>
-    </div>
-
-    <div class="flip-card">
-      <div class="flip-inner">
-        <div class="flip-front"><img src="images/banhmismall.png" alt="Bánh mì"></div>
-        <div class="flip-back"><p class="card-text">"Bánh mì – a humble baguette that carries the warmth of Vietnamese streets, blending old memories and bold flavors in every bite."</p></div>
-      </div>
-    </div>
-  </div>
-      
+  <section class="card-popup" aria-hidden="true" aria-modal="true" role="dialog" aria-label="Card details">
+    <button class="popup-close" type="button" aria-label="Close card details">×</button>
+    <div class="popup-content"><div class="popup-card-slot" aria-hidden="true"></div><div class="popup-meaning"></div></div>
+    <div class="popup-card" aria-hidden="true"><div class="popup-card-inner"><img class="popup-face popup-front" alt=""><img class="popup-face popup-back" src="images/backcard.png" alt=""></div></div>
+  </section>
 </body>
 </html>
